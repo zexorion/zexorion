@@ -22,6 +22,8 @@ A minimal, watermark-free social media extractor built as an open-source, statel
 
 [![Python, C++, JavaScript, TypeScript, CSS, Bash, Markdown, Linux, Arch Linux, Kali Linux, Git, GitHub, Neovim, VS Code, Obsidian, Vercel](https://skillicons.dev/icons?i=python,cpp,js,ts,css,bash,md,linux,arch,kali,git,github,neovim,vscode,obsidian,vercel&perline=8)](https://skillicons.dev)
 
+[![Docker, AWS](https://skillicons.dev/icons?i=docker,aws)](https://skillicons.dev)
+
 ## Stats
 
 <p align="center">
