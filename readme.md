@@ -1,4 +1,4 @@
-![Banner](assets/whoami7.svg)
+![Banner](assets/whoamii.svg)
 
 Hi, I'm [Abdulrahman Agiba | zex](https://zexorion.vercel.app/) — a 3rd-year IT student at the Faculty of Computers and Information @ [Tanta University](https://ci.tanta.edu.eg/en/) , currently getting into cloud computing , specifically cloud security.
 
