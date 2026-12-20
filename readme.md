@@ -26,12 +26,6 @@ A minimal, watermark-free social media extractor built as an open-source, statel
 
 ## Stats
 
-<div align="center">
-  <h3>Profile Views: <img height="40" src="https://count.getloli.com/@zexorion?name=zexorion&theme=sketch-1&padding=4&offset=1&scale=1&pixelated=1&darkmode=1" align="absmiddle" alt="Views Counter" /></h3>
-</div>
-
-<br>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=zexorion&theme=dark&hide_border=true&background=00000000&stroke=B69374&ring=F5E6D3&fire=F5E6D3&currStreakLabel=F5E6D3&sideNums=B69374&currStreakNum=F5E6D3&sideLabels=B69374&dates=B69374" alt="GitHub Streak" />
 </p>
