@@ -14,9 +14,9 @@ A secure lock screen and vault protection plugin officially published in the [Ob
 
 ### [Oxiv](https://github.com/zexorion/Oxiv)
 
-A minimal, watermark-free social media extractor built as an open-source, stateless app with zero-retention architecture. Live at [oxivapp.vercel.app](https://oxivapp.vercel.app). Currently supports TikTok and Pinterest with watermark-free downloads, direct MP4/MP3 extraction, and client-side ZIP bundling.
+A minimal, watermark-free social media extractor built as an open-source, stateless app with zero-retention architecture. Live at [oxivdl.vercel.app](https://oxivdl.vercel.app). Currently supports TikTok and Pinterest with watermark-free downloads, direct MP4/MP3 extraction, and client-side ZIP bundling.
 
-[![Live on Vercel](https://img.shields.io/badge/Live-oxivapp.vercel.app-333333?style=flat-square&logo=vercel&logoColor=white)](https://oxivapp.vercel.app) [![License](https://img.shields.io/github/license/zexorion/Oxiv?style=flat-square&color=483699)](https://github.com/zexorion/Oxiv/blob/main/LICENSE) [![Stars](https://img.shields.io/github/stars/zexorion/Oxiv?style=flat-square&color=EBCB8B)](https://github.com/zexorion/Oxiv/stargazers)
+[![Live on Vercel](https://img.shields.io/badge/Live-oxivdl.vercel.app-333333?style=flat-square&logo=vercel&logoColor=white)](https://oxivdl.vercel.app) [![License](https://img.shields.io/github/license/zexorion/Oxiv?style=flat-square&color=483699)](https://github.com/zexorion/Oxiv/blob/main/LICENSE) [![Stars](https://img.shields.io/github/stars/zexorion/Oxiv?style=flat-square&color=EBCB8B)](https://github.com/zexorion/Oxiv/stargazers)
 
 ## Stack
 
