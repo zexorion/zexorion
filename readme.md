@@ -1,8 +1,8 @@
 ![Banner](assets/whoamii.svg)
 
-Hi, I'm [Abdulrahman Agiba](https://zexorion.vercel.app/) (`zexorion` | `zex`), a 3rd-year IT student at [Tanta University](https://ci.tanta.edu.eg/en/) focusing on **cloud engineering** and **cloud security**.
+Hi, I'm [Abdulrahman Agiba](https://zexorion.vercel.app/) - you can find me under the handle `zexorion` | `zex`. I'm an IT student at [Tanta University](https://ci.tanta.edu.eg/en/), currently focusing on **cloud engineering**, **cloud security**, and **aws**.
 
-In my free time, I hunt bugs and build open-source software: Linux tools, Obsidian plugins, and the occasional useful web app. I'm also part of the [Hidden Lock Team](https://www.hiddenlockteam.com/), supporting the Arab Linux community by [solving Linux issues](https://www.hiddenlockteam.com/p/issues-linux-hidden-lock-team-root-bg.html).
+In my free time, I enjoy hunting some bugs and building opensource software: Linux tools, Obsidian plugins, and the occasional useful web app. I'm also part of the [Hidden Lock Team](https://www.hiddenlockteam.com/), supporting the Arab Linux community by [solving Linux issues](https://www.hiddenlockteam.com/p/issues-linux-hidden-lock-team-root-bg.html).
 
 Projects, stack, and everything else are on [zexorion.vercel.app](https://zexorion.vercel.app/).
 
