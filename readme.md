@@ -6,17 +6,17 @@ In my free time, I hunt bugs and build opensource software - linux tools , obsid
 
 ## Featured Projects
 
+### [Oxiv](https://github.com/zexorion/Oxiv)
+
+A minimal, watermark-free social media extractor built as an open-source, stateless app with zero-retention architecture. Available on the web at [oxivdl.vercel.app](https://oxivdl.vercel.app) and as a native [Android APK](https://github.com/zexorion/Oxiv/releases/latest). Supports TikTok, Instagram, Facebook, Pinterest, and X with watermark-free video/audio downloads, direct gallery saving, and client-side ZIP bundling.
+
+[![Live on Vercel](https://img.shields.io/badge/Live-oxivdl.vercel.app-333333?style=flat-square&logo=vercel&logoColor=white)](https://oxivdl.vercel.app) [![Android APK](https://img.shields.io/github/v/release/zexorion/Oxiv?label=Android%20APK&logo=android&logoColor=white&color=483699&style=flat-square)](https://github.com/zexorion/Oxiv/releases/latest) [![License](https://img.shields.io/github/license/zexorion/Oxiv?style=flat-square&color=483699)](https://github.com/zexorion/Oxiv/blob/main/LICENSE) [![Stars](https://img.shields.io/github/stars/zexorion/Oxiv?style=flat-square&color=EBCB8B)](https://github.com/zexorion/Oxiv/stargazers)
+
 ### [StoneGate for Obsidian](https://github.com/zexorion/StoneGate-plugin)
 
 A secure lock screen and vault protection plugin officially published in the [Obsidian Community Store](https://community.obsidian.md/plugins/stonegate). StoneGate protects your Obsidian vault and specific folders with password authentication, automatic idle timeouts, brute-force lockouts, and a stealth mode for hiding protected folders.
 
 [<img src="https://img.shields.io/github/v/release/zexorion/StoneGate-plugin?label=Latest%20Release&color=483699&style=flat-square">](https://github.com/zexorion/StoneGate-plugin/releases) [<img src="https://img.shields.io/github/stars/zexorion/StoneGate-plugin?style=flat-square&color=EBCB8B">](https://github.com/zexorion/StoneGate-plugin/stargazers) [<img src="https://img.shields.io/badge/dynamic/json?logo=obsidian&color=483699&label=downloads&query=$[%22stonegate%22].downloads&url=https://raw.githubusercontent.com/obsidianmd/obsidian-releases/master/community-plugin-stats.json&style=flat-square">](https://obsidian.md/plugins?id=stonegate)
-
-### [Oxiv](https://github.com/zexorion/Oxiv)
-
-A minimal, watermark-free social media extractor built as an open-source, stateless app with zero-retention architecture. Live at [oxivdl.vercel.app](https://oxivdl.vercel.app). Currently supports TikTok and Pinterest with watermark-free downloads, direct MP4/MP3 extraction, and client-side ZIP bundling.
-
-[![Live on Vercel](https://img.shields.io/badge/Live-oxivdl.vercel.app-333333?style=flat-square&logo=vercel&logoColor=white)](https://oxivdl.vercel.app) [![License](https://img.shields.io/github/license/zexorion/Oxiv?style=flat-square&color=483699)](https://github.com/zexorion/Oxiv/blob/main/LICENSE) [![Stars](https://img.shields.io/github/stars/zexorion/Oxiv?style=flat-square&color=EBCB8B)](https://github.com/zexorion/Oxiv/stargazers)
 
 ## Stack
 
